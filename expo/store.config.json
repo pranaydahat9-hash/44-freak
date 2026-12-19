@@ -1,0 +1,35 @@
+{
+  "configVersion": 0,
+  "apple": {
+    "info": {
+      "en-US": {
+        "title": "VoltFleet: EV Fleet Planner",
+        "subtitle": "EV routes and charging",
+        "description": "Plan your electric delivery day around the battery, not against it.\n\nVoltFleet Optimizer helps you keep every EV in your fleet moving. Add your vehicles with their model and battery size, then see the charge of the whole fleet at a glance.\n\nAdd delivery orders with pickup and drop locations, cargo weight and time windows. Run the plan and each vehicle's route is drawn on the map, ready to open for navigation in Google Maps.\n\nSign-in is optional and unlocks road routes and turn lists. Your fleet, orders and plans stay only on this phone.\n\nWhat you can do:\n- Add EVs and track their battery charge\n- Enter delivery orders with pickup, drop and cargo weight\n- Set planning rules that fit how you work\n- Run a plan and view each route on the map\n- Follow road directions turn by turn once signed in\n\nSpend less time juggling charge levels and more time delivering on schedule.",
+        "keywords": [
+          "electric",
+          "vehicle",
+          "dispatch",
+          "logistics",
+          "driver",
+          "battery",
+          "courier",
+          "route",
+          "charging",
+          "van",
+          "schedule"
+        ],
+        "promoText": ""
+      }
+    }
+  },
+  "play": {
+    "info": {
+      "en-US": {
+        "title": "VoltFleet Optimizer",
+        "shortDescription": "Plan EV delivery routes around battery charge and order time windows.",
+        "fullDescription": "VoltFleet Optimizer is a planning tool for people who run electric delivery vehicles. It brings your vehicles, batteries and delivery orders together so you can plan the day with confidence.\n\nStart by adding each EV to your fleet with its model and battery size in kWh. The home screen shows the charge across your fleet, so you can see at a glance what each vehicle can handle today.\n\nNext, enter your delivery orders. Each one holds a pickup, a drop-off, the cargo weight in kilograms and a time window. All orders are collected in a single list, which keeps the schedule easy to review.\n\nWhen you are ready, run the plan. The map draws a route for every vehicle, and once you are signed in it follows the roads and lists each turn. A shortcut opens the route in Google Maps whenever you want turn-by-turn navigation.\n\nPlanning rules in settings let you shape how the plan is built, so the result matches how your operation really works.\n\nKey features:\n- Fleet list with battery size and charge for every electric vehicle\n- Delivery orders with pickup, drop, cargo weight and time windows\n- One-tap route planning for the whole fleet\n- Route map with road directions and a Google Maps handoff\n- Optional Google or email sign-in for road routes and turn lists; fleet data stays on this phone\n\nIf you dispatch vans, cargo bikes or small trucks that run on batteries, this planner helps cut guesswork from charging and routing. Add your vehicles, list your orders and let the plan show the way."
+      }
+    }
+  }
+}

@@ -1,0 +1,179 @@
+{
+  "apiVersion": 1,
+  "unknownEnumValue": "__unknown__",
+  "operations": [
+    {
+      "name": "computeRoadRoute",
+      "method": "POST",
+      "path": "/api/public/road-route",
+      "file": "src/routes/api/public/road-route.ts",
+      "summary": "Road route and turn directions through the stops in order",
+      "public": false,
+      "input": {
+        "$schema": "http://json-schema.org/draft-07/schema#",
+        "type": "object",
+        "properties": {
+          "stops": {
+            "minItems": 2,
+            "maxItems": 12,
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "lat": {
+                  "type": "number",
+                  "minimum": -90,
+                  "maximum": 90
+                },
+                "lng": {
+                  "type": "number",
+                  "minimum": -180,
+                  "maximum": 180
+                }
+              },
+              "required": [
+                "lat",
+                "lng"
+              ]
+            }
+          }
+        },
+        "required": [
+          "stops"
+        ]
+      },
+      "output": {
+        "$schema": "http://json-schema.org/draft-07/schema#",
+        "type": "object",
+        "properties": {
+          "distanceMeters": {
+            "type": "number"
+          },
+          "durationSeconds": {
+            "type": "number"
+          },
+          "polyline": {
+            "type": "string"
+          },
+          "legs": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "distanceMeters": {
+                  "type": "number"
+                },
+                "durationSeconds": {
+                  "type": "number"
+                },
+                "steps": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "instruction": {
+                        "type": "string"
+                      },
+                      "maneuver": {
+                        "type": "string"
+                      },
+                      "distanceMeters": {
+                        "type": "number"
+                      }
+                    },
+                    "required": [
+                      "instruction",
+                      "maneuver",
+                      "distanceMeters"
+                    ],
+                    "additionalProperties": false
+                  }
+                }
+              },
+              "required": [
+                "distanceMeters",
+                "durationSeconds",
+                "steps"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        "required": [
+          "distanceMeters",
+          "durationSeconds",
+          "polyline",
+          "legs"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "deleteAccount",
+      "method": "DELETE",
+      "path": "/api/public/account",
+      "file": "src/routes/api/public/account.ts",
+      "summary": "Permanently delete the signed-in person's account",
+      "public": false,
+      "input": null,
+      "output": {
+        "$schema": "http://json-schema.org/draft-07/schema#",
+        "type": "object",
+        "properties": {
+          "deleted": {
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "deleted"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "getMapConfig",
+      "method": "GET",
+      "path": "/api/public/map-config",
+      "file": "src/routes/api/public/map-config.ts",
+      "summary": "What a web page needs to show a Google map",
+      "public": true,
+      "input": null,
+      "output": {
+        "$schema": "http://json-schema.org/draft-07/schema#",
+        "type": "object",
+        "properties": {
+          "browserKey": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "trackingId": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "required": [
+          "browserKey",
+          "trackingId"
+        ],
+        "additionalProperties": false
+      }
+    }
+  ],
+  "sources": {
+    "expo/lib/lovable-api-version.ts": "sha256:bbc28bb4d07a1e7199dd69f190bbfaac8cdd318c897aebaf1647153f5536ce16",
+    "src/integrations/supabase/client.server.ts": "sha256:f864dbdb2bfb0b4ba0e902a5cf7fd04133781082779d5a60652662a00268a43b",
+    "src/lib/api-auth.server.ts": "sha256:733109181717229a549519e9a16c93bf6f7dccbfcfef0baf8fffcd182ead50bb",
+    "src/lib/api-route.ts": "sha256:f9ab494dbc5d1688b346c8943a0ab4e673b562bdcd2f7e1dada47ba5dbd0d7c2",
+    "src/lib/api-schemas/road-route.ts": "sha256:10f0662d041419773a9cc6d44f20e245930ad371d33e85d9f6efd17556e294c8",
+    "src/lib/google-routes.server.ts": "sha256:e7fc3358c2a96d6bbccfd7c32dc54b38d7138595bc159ef7580696a185007866",
+    "src/lib/supabase-auth-api.server.ts": "sha256:c86f204e028cd834405e3e73045f139f12f423650c89774eb2a4857ccac9904e",
+    "src/routes/api/public/account.ts": "sha256:ea720b4e256969bb1445cf2740fa8f768496505fa4f0c7d39b79de13d9cfef4e",
+    "src/routes/api/public/map-config.ts": "sha256:5c7e2e7e38c7cf51b14cba1351a96af156d42b2c65af3b07d5770c2b5d28f15e",
+    "src/routes/api/public/road-route.ts": "sha256:4efd48302d747d1510f18a2e6d20e5a4e94f82c74bd7c03d40fadb97a2fa0663",
+    "src/routes/api/public/version.ts": "sha256:9e6b533b0f177cd0b45672d980691207ab4373b074d49f6cd377fa90dff88f9f"
+  }
+}
